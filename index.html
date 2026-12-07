@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Expense Tracker</h1>
+
+        <!-- Live Balance Section -->
+        <div class="balance-card">
+            <p>Your balance</p>
+            <h2 class="id">PKR 0</h2>
+            <div class="summary">
+                <div class="income-box">
+                    <span>Income</span>
+                    <p id="total-income">+PKR 0</p>
+                </div>
+                <div class="expense-box">
+                    <span>Expense</span>
+                    <div id="total-expense"></div>
+                </div>
+            </div>
+        </div>
+
+        <!--Add Transaction Form-->
+        <form id="transaction-form"></form>
+        <input type="text" id="title" placeholder="Title (e.g Freelance, Chai, Internet)" required>
+        <input type="number" id="amount" placeholder="Amount (PKR)" required>
+
+        <select id="type">
+            <option value="income">Income (+)</option>
+            <option value="expense">Expense (-)</option>
+        </select>
+
+        <select id="category">
+            <option value="Salary/Freelance">Salary / Freelance</option>
+            <option value="Food">Food</option>
+            <option value="Bills">Bills</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <button type="submit">Add Transaction</button>
+
+        <!--Filter and History-->
+        <div class="history-header">
+            <h3>History</h3>
+            <select id="filter-category">
+                <option value="All">All categories</option>
+                <option value="Salary/Freelance">Salary / Freelance</option>
+                <option value="Food">Food</option>
+                <option value="Bills">Bills</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+        <ul id="transaction-list"></ul>
+    </div>
+</body>
+</html>
